@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bài 3</title>
+</head>
+<body>
+
+
+<script>
+
+
+  function sosanhtinhtong (a,b) {
+    if (a>b) {
+      alert("Thông báo: Số " + a + " lớn hơn số " + b);
+    } else {
+      return a + b;
+
+    }
+  }
+
+
+  function display () {
+    let a = +prompt("nhập số a vào đây: ");
+    let b = +prompt("nhập số b vào đây: ");
+    let result = sosanhtinhtong(a, b);
+    if (result !== undefined) {
+      alert("Tổng là: " + result);
+    }
+
+  }
+
+  display();
+
+</script>
+
+</body>
+</html>

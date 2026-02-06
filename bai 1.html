@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Bài 1 - Bản chuẩn</title>
+  <style>
+    body { height: 100vh; margin: 0; display: flex; justify-content: center; align-items: center; }
+    button {
+      padding: 15px 30px; font-size: 1.2rem; cursor: pointer;
+      background: #4CAF50; color: white; border: none; border-radius: 10px;
+      position: absolute; transition: 0.2s;
+    }
+  </style>
+</head>
+<body>
+
+<button id="btn" onmouseover="jump()" onclick="alertMessage()">Ấn vào đây!</button>
+
+<script>
+  let count = 0;
+
+  function jump() {
+    if (count < 2) {
+      let x = Math.random() * (window.innerWidth - 150);
+      let y = Math.random() * (window.innerHeight - 50);
+
+      let btn = document.getElementById("btn");
+      btn.style.left = x + "px";
+      btn.style.top = y + "px";
+
+      count++; // Đếm số lần đã nhảy
+    }
+    // Sau 2 lần nhảy, hàm jump() này sẽ không làm gì nữa, nút đứng yên
+  }
+
+  function alertMessage() {
+    // Chỉ khi count đã đủ 2 (đã nhảy xong) thì mới hiện alert
+    if (count >= 2) {
+      alert("Xin chào!!!");
+      count = 0; // Chơi lại từ đầu
+    }
+  }
+</script>
+
+</body>
+</html>

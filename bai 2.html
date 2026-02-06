@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>bài 2</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 50px;
+      background-color: #f0f2f5;
+    }
+    .result { font-size: 2rem; color: #0984e3; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+<h3>Kết quả hàm tăng số:</h3>
+<div id="display" class="result"></div>
+
+<script>
+  function congmot (number) {
+    return number + 1;
+  }
+
+  let sobandau = +prompt("nhập 1 số bất kỳ: ");
+  let ketqua = congmot(sobandau);
+
+  document.getElementById("display").innerHTML = sobandau + " tăng lên 1 số là: " + ketqua;
+</script>
+
+</body>
+</html>
